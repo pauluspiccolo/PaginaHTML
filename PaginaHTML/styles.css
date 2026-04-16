@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Color arena claro de fondo inicial */
+    background-color: #fdf5e6; 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Transición suave para cuando JS cambie el color */
+    transition: background-color 0.5s ease; 
+}
+
+/* Estilos del Encabezado */
+.header-safari {
+    background-color: #d4a373; /* Café arena */
+    padding: 30px 20px;
+    text-align: center;
+    color: #4a3728; /* Café oscuro */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Estilos de la Navegación */
+.nav-safari {
+    background-color: #8b5a2b; /* Café madera */
+    padding: 15px;
+}
+
+.nav-safari ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-safari a {
+    color: #fdf5e6;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-safari a:hover {
+    color: #e9c46a; /* Amarillo jirafa */
+}
+
+/* Estilos de la Sección Principal */
+.contenedor-main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Tarjeta de información */
+.tarjeta-info {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(139, 90, 43, 0.2);
+    padding: 40px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    border: 2px solid #d4a373;
+}
+
+.oculto {
+    display: none;
+}
+
+.tarjeta-info h2 {
+    color: #8b5a2b;
+    margin-bottom: 15px;
+}
+
+.tarjeta-info p {
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Botones */
+.grupo-botones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Clase de botón 1 */
+.btn-jirafa {
+    background-color: #e9c46a; 
+    color: #4a3728;
+}
+
+.btn-jirafa:hover {
+    background-color: #f4a261;
+    transform: translateY(-2px);
+}
+
+/* Clase de botón 2 */
+.btn-hoja {
+    background-color: #a3b18a; 
+    color: #344e41;
+}
+
+.btn-hoja:hover {
+    background-color: #588157;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Estilos del Pie de Página */
+.footer-safari {
+    background-color: #4a3728;
+    color: #fdf5e6;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
